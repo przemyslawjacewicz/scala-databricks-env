@@ -1,5 +1,5 @@
-// Versions
 name    := "scala-databricks-env"
+organization := "pl.epsilondeltalimit"
 version := "1.0"
 
 scalaVersion := "2.13.16"
@@ -7,6 +7,8 @@ scalacOptions ++= Seq("-feature", "-language:reflectiveCalls")
 
 val sparkVersion = "4.0.0"
 val deltaVersion = "4.0.0"
+
+Test / fork := true
 
 // Dependencies
 libraryDependencies ++= Seq(
